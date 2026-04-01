@@ -4,8 +4,8 @@ import logging
 from aiogram import Bot
 import asyncio
 
-API_TOKEN = '8784009909:AAEFEctfrhmMRqjmeORUsVF_KoD-k05IMt8'
-ADMIN_ID = '8400776382'
+API_TOKEN = '8506317134:AAE7nzQpNkby6oHi7u0j-I26SIBMrARmyWI'
+ADMIN_ID = '8743035534'
 MAX_RESTARTS = 5
 RESTART_PERIOD = 60  # Seconds
 
